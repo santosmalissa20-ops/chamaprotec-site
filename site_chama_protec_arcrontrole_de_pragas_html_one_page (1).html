@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chama Protec ARCRONTROLE DE PRAGAS</title>
+  <meta name="description" content="Chama Protec ARCRONTROLE DE PRAGAS – Desinfestação profissional para casas e empresas. Orçamentos rápidos, equipa certificada e produtos seguros." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a;           /* fundo escuro/navy */
+      --brand:#22c55e;        /* verde primário */
+      --brand-2:#16a34a;      /* verde mais escuro */
+      --text:#0b1220;         /* texto escuro */
+      --muted:#6b7280;        /* cinza */
+      --card:#ffffff;         /* fundos de cards */
+      --soft:#f1f5f9;         /* cinza claro */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;color:var(--text);}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1100px,92%);margin-inline:auto}
+    .btn{display:inline-block;padding:.9rem 1.2rem;border-radius:999px;font-weight:700;letter-spacing:.2px}
+    .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 20px rgba(34,197,94,.25)}
+    .btn-primary:hover{background:var(--brand-2)}
+    .btn-outline{border:2px solid var(--brand);color:var(--brand)}
+    header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e5e7eb;z-index:40}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0}
+    .brand{display:flex;gap:.7rem;align-items:center}
+    .brand .logo{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#34d399);display:grid;place-items:center;color:#fff;font-weight:800}
+    .brand h1{font-size:1.05rem;margin:0;line-height:1}
+    nav ul{display:flex;gap:1rem;list-style:none;margin:0;padding:0}
+    nav a{padding:.6rem .8rem;border-radius:10px}
+    nav a:hover{background:var(--soft)}
+    /* Hero */
+    .hero{background:radial-gradient(1200px 500px at 70% -10%, rgba(34,197,94,.18), transparent), var(--bg);color:#e2e8f0;padding:4.5rem 0 3.2rem}
+    .hero h2{font-size:clamp(1.8rem,4vw,3rem);margin:.2rem 0 .6rem}
+    .hero p{color:#cbd5e1;max-width:60ch}
+    .hero .cta{margin-top:1.2rem;display:flex;gap:.75rem;flex-wrap:wrap}
+    .hero .badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);padding:.45rem .7rem;border-radius:999px;font-weight:600}
+    /* Sections */
+    section{padding:3rem 0}
+    .section-title{font-size:1.6rem;margin:0 0 .6rem}
+    .muted{color:var(--muted)}
+    /* Grid */
+    .grid{display:grid;gap:1rem}
+    @media(min-width:700px){.grid-cols-3{grid-template-columns:repeat(3,1fr)}.grid-cols-2{grid-template-columns:repeat(2,1fr)}}
+    .card{background:var(--card);border:1px solid #e5e7eb;border-radius:18px;padding:1.1rem;box-shadow:0 6px 18px rgba(2,6,23,.06)}
+    .card h3{margin:.2rem 0 .4rem}
+    .icon{width:42px;height:42px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-weight:800}
+    /* Feature list */
+    .tick{display:flex;gap:.6rem;align-items:flex-start}
+    .tick span{background:var(--brand);color:#fff;border-radius:999px;display:inline-grid;place-items:center;width:22px;height:22px;font-size:.9rem;font-weight:800;flex:0 0 auto}
+    /* Testimonials */
+    .testi{display:flex;gap:1rem;align-items:center}
+    .avatar{width:44px;height:44px;border-radius:50%;background:var(--soft)}
+    /* Footer */
+    footer{background:#0b1220;color:#cbd5e1;padding:2.2rem 0;margin-top:2rem}
+    footer a{color:#e2e8f0}
+    .tiny{font-size:.9rem}
+    /* Contact form */
+    form{display:grid;gap:.8rem}
+    input, textarea, select{padding:.9rem;border:1px solid #e5e7eb;border-radius:12px;font:inherit}
+    label{font-weight:600}
+    .pill{display:inline-block;padding:.35rem .6rem;border-radius:999px;border:1px solid #d1d5db;background:#fff}
+    /* Floating WhatsApp */
+    .whatsapp-fab{position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;color:#fff;font-weight:900;box-shadow:0 10px 25px rgba(0,0,0,.25);z-index:50}
+  </style>
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Ir para início">
+        <div class="logo">CP</div>
+        <h1>Chama Protec <span style="opacity:.75">ARCRONTROLE DE PRAGAS</span></h1>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#porque">Porquê nós</a></li>
+          <li><a href="#testemunhos">Testemunhos</a></li>
+          <li><a href="#contactos">Contactos</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary" href="#contactos">Orçamento grátis</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container">
+      <span class="badge">✅ Produtos certificados • 🚚 Resposta rápida</span>
+      <h2>Controle eficaz de pragas para sua casa e empresa</h2>
+      <p>Na <strong>Chama Protec ARCRONTROLE DE PRAGAS</strong>, protegemos pessoas e negócios com métodos modernos, equipa especializada e foco na segurança. O seu espaço <em>livre de pragas</em>, como deve ser.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#contactos">Pedir orçamento</a>
+        <a class="btn btn-outline" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre / Destaques -->
+  <section id="sobre">
+    <div class="container grid grid-cols-2">
+      <div class="card">
+        <div class="icon">🛡️</div>
+        <h3>Quem somos</h3>
+        <p>Somos especialistas em desinfestação e controlo de pragas. Atuamos com responsabilidade, rapidez e garantia de eficácia, usando produtos aprovados e seguros.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🌱</div>
+        <h3>Missão & valores</h3>
+        <p>Entregar soluções sustentáveis que protegem a saúde das famílias e a continuidade dos negócios, com transparência, segurança e acompanhamento.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos">
+    <div class="container">
+      <h2 class="section-title">Serviços</h2>
+      <p class="muted">Soluções completas de desinfestação e prevenção.</p>
+      <div class="grid grid-cols-3" style="margin-top:1rem">
+        <div class="card">
+          <div class="icon">🪳</div>
+          <h3>Baratas</h3>
+          <p>Tratamentos dirigidos com gel e pulverização residual para eliminação rápida e duradoura.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🐭</div>
+          <h3>Ratos e roedores</h3>
+          <p>Iscos seguros e monitorização contínua, com medidas de exclusão e vedação.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🦟</div>
+          <h3>Mosquitos & moscas</h3>
+          <p>Nebulização e controlo de focos, com atenção a áreas sensíveis e perímetros externos.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🐜</div>
+          <h3>Formigas & térmitas</h3>
+          <p>Iscos e barreiras químicas/mecânicas para colónias, com inspeções periódicas.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🧼</div>
+          <h3>Desinfeção de ambientes</h3>
+          <p>Casas, empresas, escolas e unidades de saúde. Protocolos e registos técnicos.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🔄</div>
+          <h3>Manutenção preventiva</h3>
+          <p>Planos mensais/trimestrais, relatórios e recomendações para evitar reinfestações.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Porquê escolher -->
+  <section id="porque" style="background:var(--soft)">
+    <div class="container">
+      <h2 class="section-title">Porquê escolher a Chama Protec?</h2>
+      <div class="grid grid-cols-2" style="margin-top:.5rem">
+        <div class="card">
+          <div class="tick"><span>✓</span><p><strong>Produtos seguros e certificados</strong> – adequados para espaços residenciais e comerciais.</p></div>
+          <div class="tick"><span>✓</span><p><strong>Atendimento rápido</strong> – resposta ágil e horários flexíveis.</p></div>
+          <div class="tick"><span>✓</span><p><strong>Equipa técnica</strong> – profissionais treinados e equipamentos modernos.</p></div>
+          <div class="tick"><span>✓</span><p><strong>Garantia de eficácia</strong> – acompanhamento pós-serviço e orientação preventiva.</p></div>
+        </div>
+        <div class="card">
+          <h3>Áreas de atendimento</h3>
+          <p class="muted">Substituir pela vossa zona de atuação.</p>
+          <ul>
+            <li>Praia, Assomada, Pedra Badejo…</li>
+            <li>Residencial, empresarial, restauração, condomínios</li>
+            <li>Atendimento por marcação e urgências</li>
+          </ul>
+          <p class="tiny">Precisa noutra zona? <a href="#contactos">Fale connosco</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testemunhos -->
+  <section id="testemunhos">
+    <div class="container">
+      <h2 class="section-title">O que dizem os clientes</h2>
+      <div class="grid grid-cols-2" style="margin-top:1rem">
+        <div class="card testi">
+          <div class="avatar"></div>
+          <div>
+            <p>“Resolveram o problema de ratos na minha loja em poucas horas. Profissionais e atenciosos.”</p>
+            <p class="tiny muted">— Cliente Comercial</p>
+          </div>
+        </div>
+        <div class="card testi">
+          <div class="avatar"></div>
+          <div>
+            <p>“Serviço excelente, passaram as orientações de prevenção e fizeram follow‑up.”</p>
+            <p class="tiny muted">— Cliente Residencial</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contactos -->
+  <section id="contactos" style="background:var(--soft)">
+    <div class="container">
+      <h2 class="section-title">Contactos & Orçamentos</h2>
+      <div class="grid grid-cols-2" style="margin-top:1rem">
+        <div class="card">
+          <h3>Fale connosco</h3>
+          <p class="muted">Preencha o formulário e retornaremos rapidamente. Também atendemos via WhatsApp.</p>
+          <form onsubmit="sendWhatsApp(event)">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" placeholder="O seu nome" required />
+
+            <label for="telefone">Telefone/WhatsApp</label>
+            <input id="telefone" name="telefone" placeholder="(+238) 9xx xxx" />
+
+            <label for="servico">Tipo de serviço</label>
+            <select id="servico" name="servico">
+              <option>Baratas</option>
+              <option>Ratos/Roedores</option>
+              <option>Mosquitos/Moscas</option>
+              <option>Formigas/Térmitas</option>
+              <option>Desinfeção</option>
+              <option>Manutenção</option>
+            </select>
+
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva o problema, local e urgência"></textarea>
+
+            <button class="btn btn-primary" type="submit">Pedir orçamento no WhatsApp</button>
+          </form>
+          <p class="tiny muted" style="margin-top:.6rem">Ao enviar, será aberto um link no WhatsApp com os seus dados pré‑preenchidos.</p>
+        </div>
+        <div class="card">
+          <h3>Outros contactos</h3>
+          <p><strong>Telefone:</strong> <span class="pill" id="phoneDisplay">+238 900 0000</span></p>
+          <p><strong>Email:</strong> <span class="pill" id="mailDisplay">contato@chamaprotec.cv</span></p>
+          <p><strong>Localização:</strong> Praia, Santiago – Cabo Verde</p>
+          <div style="height:220px;border-radius:14px;overflow:hidden;border:1px solid #e5e7eb;background:#eef2ff;display:grid;place-items:center;margin-top:.6rem">
+            <p class="muted">[Mapa / foto da equipa / logotipo]</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center">
+        <p class="tiny">© <span id="year"></span> Chama Protec ARCRONTROLE DE PRAGAS. Todos os direitos reservados.</p>
+        <p class="tiny">Política de Privacidade • Termos</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a class="whatsapp-fab" id="waFab" href="#" aria-label="WhatsApp">
+    ☎️
+  </a>
+
+  <script>
+    // CONFIGURAR: edite estes valores
+    const COMPANY_WHATSAPP = "+2389000000"; // coloque o número com indicativo, sem espaços nem traços
+    const COMPANY_PHONE    = "+238 900 0000";
+    const COMPANY_EMAIL    = "contato@chamaprotec.cv";
+
+    document.getElementById('phoneDisplay').textContent = COMPANY_PHONE;
+    document.getElementById('mailDisplay').textContent  = COMPANY_EMAIL;
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Link do botão flutuante
+    const fab = document.getElementById('waFab');
+    fab.href = `https://wa.me/${COMPANY_WHATSAPP}`;
+
+    // Envio do formulário para WhatsApp
+    function sendWhatsApp(e){
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const tel  = document.getElementById('telefone').value.trim();
+      const serv = document.getElementById('servico').value;
+      const msg  = document.getElementById('mensagem').value.trim();
+      const texto = encodeURIComponent(
+        `Olá, sou ${nome}.\nServiço: ${serv}.\nTelefone: ${tel || '-'}\nMensagem: ${msg || '-'}\nVim pelo site.`
+      );
+      const link = `https://wa.me/${COMPANY_WHATSAPP}?text=${texto}`;
+      window.open(link, '_blank');
+    }
+  </script>
+</body>
+</html>
